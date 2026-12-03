@@ -1,13 +1,6 @@
 {
   "posters": [
     {
-      "poster_id": "20261203-trial-poster",
-      "title": "Trial poster",
-      "message": "If you can read this, posters work.",
-      "admin_id": "narendaransg",
-      "expires_at": 1796407414569
-    },
-    {
       "poster_id": "20261204-welcome",
       "title": "Welcome to the Save Room",
       "message": "Your plushie squad is ready. One focus block today is all it takes.",
