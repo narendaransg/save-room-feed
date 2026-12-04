@@ -1,30 +1,6 @@
 {
   "posters": [
     {
-      "poster_id": "20261204-test-three",
-      "title": "Test three",
-      "message": "Third time lucky",
-      "admin_id": "narendaransg",
-      "notify_anytime": true,
-      "expires_at": 1796479760453
-    },
-    {
-      "poster_id": "20261204-test-two",
-      "title": "Test two",
-      "message": "Second check",
-      "admin_id": "narendaransg",
-      "notify_anytime": true,
-      "expires_at": 1796478927233
-    },
-    {
-      "poster_id": "20261204-test",
-      "title": "Test",
-      "message": "Did this reach you?",
-      "admin_id": "narendaransg",
-      "notify_anytime": true,
-      "expires_at": 1796478642466
-    },
-    {
       "poster_id": "20261204-welcome",
       "title": "Welcome to the Save Room",
       "message": "Your plushie squad is ready. One focus block today is all it takes.",
