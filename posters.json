@@ -1,13 +1,6 @@
 {
   "posters": [
     {
-      "poster_id": "test-14-signed",
-      "title": "Signed feed test",
-      "message": "If you can read this on 1.4, the signature check works.",
-      "min_version": 12,
-      "expires_at": 1796662806824
-    },
-    {
       "poster_id": "20261204-welcome",
       "title": "Welcome to the Save Room",
       "message": "Your plushie squad is ready. One focus block today is all it takes.",
@@ -17,6 +10,6 @@
       "cta_label": "Start a block"
     }
   ],
-  "seq": 1796576406,
-  "issued_at": 1796576406893
+  "seq": 1796577084,
+  "issued_at": 1796577084582
 }
